@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DoDo Shop - متجر الملحقات والمونتاج</title>
+    <title>DoDo Shop - المتجر الإلكتروني</title>
     <style>
         body { font-family: Tahoma, sans-serif; background-color: #f4f7f6; margin: 0; padding: 0; color: #333; }
         header { background-color: #111; color: #fff; text-align: center; padding: 30px 20px; }
-        header h1 { margin: 0; font-size: 26px; color: #ff5722; }
+        header h1 { margin: 0; font-size: 28px; color: #ff5722; }
         header p { margin: 10px 0 0; color: #ccc; }
         .container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
         .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
         .product-card { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; }
         .product-card h3 { margin-top: 0; color: #222; }
-        .price { color: #27ae60; font-weight: bold; font-size: 18px; margin: 10px 0; }
-        .btn { display: inline-block; background-color: #27ae60; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
-        .btn:hover { background-color: #219150; }
+        .price { color: #27ae60; font-weight: bold; font-size: 20px; margin: 10px 0; }
+        .btn-paypal { display: inline-block; background-color: #0070ba; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; width: 80%; }
+        .btn-paypal:hover { background-color: #005ea6; }
+        .btn-contact { display: inline-block; background-color: #25d366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-size: 15px; margin-top: 10px; font-weight: bold; }
         footer { text-align: center; padding: 20px; color: #777; margin-top: 40px; font-size: 14px; }
     </style>
 </head>
@@ -23,28 +24,37 @@
 
     <header>
         <h1>DoDo Shop</h1>
-        <p>وجهتك الأولى لأفضل ملحقات المونتاج، الفيديوهات، والأصول الرقمية</p>
+        <p>متجرك المتخصص لأفضل المنتجات والخدمات الرقمية</p>
     </header>
 
     <div class="container">
-        <h2 style="text-align: center; margin-bottom: 30px;">منتجاتنا المميزة</h2>
+        <h2 style="text-align: center; margin-bottom: 30px;">المنتجات المتاحة</h2>
         
         <div class="product-grid">
-            <!-- منتج 1 -->
+            <!-- المنتج الأول -->
             <div class="product-card">
-                <h3>حزمة انتقالات المونتاج</h3>
-                <p>أكثر من 50 انتقال احترافي لبرامج المونتاج.</p>
-                <div class="price">10$</div>
-                <a href="#" class="btn">اطلب الان</a>
+                <h3>اسم المنتج الأول هنا</h3>
+                <p>وصف قصير ومختصر عن تفاصيل المنتج ومميزاته.</p>
+                <div class="price">15$</div>
+                <!-- استبدل YourPayPalName باسم حسابك في بايبال -->
+                <a href="https://paypal.me/YourPayPalName/15usd" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
             </div>
 
-            <!-- منتج 2 -->
+            <!-- المنتج الثاني -->
             <div class="product-card">
-                <h3>مؤثرات صوتية بصرية</h3>
-                <p>مكتبة كاملة من المؤثرات الحصرية.</p>
-                <div class="price">5$</div>
-                <a href="#" class="btn">اطلب الان</a>
+                <h3>اسم المنتج الثاني هنا</h3>
+                <p>وصف قصير ومختصر عن تفاصيل المنتج ومميزاته.</p>
+                <div class="price">25$</div>
+                <!-- استبدل YourPayPalName باسم حسابك في بايبال -->
+                <a href="https://paypal.me/YourPayPalName/25usd" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
             </div>
+        </div>
+
+        <!-- قسم الدعم والتواصل -->
+        <div style="text-align: center; margin-top: 40px; background: #fff; padding: 25px; border-radius: 8px;">
+            <h3>هل تريد الشراء بأسلوب آخر أو لديك استفسار؟</h3>
+            <p>يمكنك التواصل معنا مباشرة لتأكيد الطلب واستلام المنتج فوراً</p>
+            <a href="https://wa.me/201000000000" target="_blank" class="btn-contact">تواصل عبر واتساب</a>
         </div>
     </div>
 
