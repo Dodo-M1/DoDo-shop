@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DoDo Shop - المتجر الإلكتروني</title>
+    <title>DoDo Shop - متجر الإكسسوارات</title>
     <style>
         body { font-family: Tahoma, sans-serif; background-color: #f4f7f6; margin: 0; padding: 0; color: #333; }
         header { background-color: #111; color: #fff; text-align: center; padding: 30px 20px; }
-        header h1 { margin: 0; font-size: 28px; color: #ff5722; }
+        header h1 { margin: 0; font-size: 28px; color: #e91e63; }
         header p { margin: 10px 0 0; color: #ccc; }
         .container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
         .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
         .product-card { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; }
         .product-card h3 { margin-top: 0; color: #222; }
-        .price { color: #27ae60; font-weight: bold; font-size: 20px; margin: 10px 0; }
-        .btn-paypal { display: inline-block; background-color: #0070ba; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; width: 80%; }
+        .price { color: #e91e63; font-weight: bold; font-size: 20px; margin: 10px 0; }
+        .btn-paypal { display: block; background-color: #0070ba; color: white; padding: 10px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 8px auto 0; width: 85%; }
         .btn-paypal:hover { background-color: #005ea6; }
-        .btn-contact { display: inline-block; background-color: #25d366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-size: 15px; margin-top: 10px; font-weight: bold; }
+        .btn-whatsapp { display: block; background-color: #25d366; color: white; padding: 10px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 8px auto 0; width: 85%; }
+        .btn-whatsapp:hover { background-color: #1eb954; }
         footer { text-align: center; padding: 20px; color: #777; margin-top: 40px; font-size: 14px; }
     </style>
 </head>
@@ -24,37 +25,55 @@
 
     <header>
         <h1>DoDo Shop</h1>
-        <p>متجرك المتخصص لأفضل المنتجات والخدمات الرقمية</p>
+        <p>تشكيلة راقية من أجمل الإكسسوارات والهدايا العصرية</p>
     </header>
 
     <div class="container">
-        <h2 style="text-align: center; margin-bottom: 30px;">المنتجات المتاحة</h2>
+        <h2 style="text-align: center; margin-bottom: 30px;">أحدث الإكسسوارات المتاحة</h2>
         
         <div class="product-grid">
-            <!-- المنتج الأول -->
+            <!-- منتج 1 -->
             <div class="product-card">
-                <h3>اسم المنتج الأول هنا</h3>
-                <p>وصف قصير ومختصر عن تفاصيل المنتج ومميزاته.</p>
+                <h3>سلسلة فضية أنيقة</h3>
+                <p>سلسلة تصميم عصري مقاومة للتغير ومتوفرة بأشكال مختلفة.</p>
                 <div class="price">15$</div>
-                <!-- استبدل YourPayPalName باسم حسابك في بايبال -->
-                <a href="https://paypal.me/YourPayPalName/15usd" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
+                <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=Minamarozuk28@gmail.com&item_name=سلسلة%20فضية%20أنيقة&amount=15.00&currency_code=USD" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
+                <a href="https://wa.me/201288342918?text=أريد%20طلب%20سلسلة%20فضية" target="_blank" class="btn-whatsapp">طلب عبر واتساب</a>
             </div>
 
-            <!-- المنتج الثاني -->
+            <!-- منتج 2 -->
             <div class="product-card">
-                <h3>اسم المنتج الثاني هنا</h3>
-                <p>وصف قصير ومختصر عن تفاصيل المنتج ومميزاته.</p>
-                <div class="price">25$</div>
-                <!-- استبدل YourPayPalName باسم حسابك في بايبال -->
-                <a href="https://paypal.me/YourPayPalName/25usd" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
+                <h3>سوار أنيق</h3>
+                <p>سوار مميز بجودة عالية يناسب جميع الأذواق والمناسبات.</p>
+                <div class="price">10$</div>
+                <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=Minamarozuk28@gmail.com&item_name=سوار%20أنيق&amount=10.00&currency_code=USD" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
+                <a href="https://wa.me/201288342918?text=أريد%20طلب%20سوار" target="_blank" class="btn-whatsapp">طلب عبر واتساب</a>
+            </div>
+
+            <!-- منتج 3 -->
+            <div class="product-card">
+                <h3>نظارة شمسية كلاسيك</h3>
+                <p>نظارة بمظهر أنيق وحماية ممتازة من أشعة الشمس.</p>
+                <div class="price">20$</div>
+                <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=Minamarozuk28@gmail.com&item_name=نظارة%20شمسية%20كلاسيك&amount=20.00&currency_code=USD" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
+                <a href="https://wa.me/201288342918?text=أريد%20طلب%20نظارة%20شمسية" target="_blank" class="btn-whatsapp">طلب عبر واتساب</a>
+            </div>
+
+            <!-- منتج 4 -->
+            <div class="product-card">
+                <h3>ساعة يد عصرية</h3>
+                <p>ساعة أنيقة بتصميم فريد واستخدام يومي راقي.</p>
+                <div class="price">30$</div>
+                <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=Minamarozuk28@gmail.com&item_name=ساعة%20يد%20عصرية&amount=30.00&currency_code=USD" target="_blank" class="btn-paypal">شراء عبر PayPal</a>
+                <a href="https://wa.me/201288342918?text=أريد%20طلب%20ساعة%20يد" target="_blank" class="btn-whatsapp">طلب عبر واتساب</a>
             </div>
         </div>
 
-        <!-- قسم الدعم والتواصل -->
+        <!-- قسم التخصيص أو الطلبات الخاصة -->
         <div style="text-align: center; margin-top: 40px; background: #fff; padding: 25px; border-radius: 8px;">
-            <h3>هل تريد الشراء بأسلوب آخر أو لديك استفسار؟</h3>
-            <p>يمكنك التواصل معنا مباشرة لتأكيد الطلب واستلام المنتج فوراً</p>
-            <a href="https://wa.me/201000000000" target="_blank" class="btn-contact">تواصل عبر واتساب</a>
+            <h3>هل تبحث عن إكسسوار معين أو طلب خاص؟</h3>
+            <p>تواصل معنا فوراً عبر الواتساب واستفسر عن التفاصيل والشحن</p>
+            <a href="https://wa.me/201288342918" target="_blank" class="btn-whatsapp" style="width: auto; display: inline-block; padding: 10px 25px;">تواصل معنا الآن</a>
         </div>
     </div>
 
